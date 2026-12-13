@@ -1,15 +1,19 @@
 
-# Imagem base do servidor Nginx
-FROM nginx:alpine
+FROM php:8.3-apache
 
-# Remove a página padrão
-RUN rm -rf /usr/share/nginx/html/*
+# Habilita módulos do Apache
+RUN a2enmod rewrite
 
-# Copia todos os arquivos e pastas do GitHub
-COPY . /usr/share/nginx/html/
+# Define a pasta pública
+WORKDIR /var/www/html
 
-# Porta utilizada pelo servidor
+# Copia todos os arquivos e subpastas
+COPY . /var/www/html/
+
+# Ajusta permissões
+RUN chown -R www-data:www-data /var/www/html
+
+# Porta HTTP
 EXPOSE 80
 
-# Inicia o Nginx
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["apache2-foreground"]
