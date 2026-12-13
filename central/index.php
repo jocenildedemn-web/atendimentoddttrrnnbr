@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
-<head>
+<head> <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHVRQ4JR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+  
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>atendimentoddttrrnnbr — Portal Educativo de Papelaria, Livros & Cultura do Papel | Brasília/DF</title>
